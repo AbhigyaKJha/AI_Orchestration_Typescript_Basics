@@ -1,0 +1,14 @@
+{
+  //tsconfig.json -> this tells the typescript compiler how to compile the code
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    "target": "es2022",//
+    "module": "commonjs",
+    "rootDir": "./src",
+    "outDir": "./dist", 
+    "strict": false,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true, 
+    "skipLibCheck": true
+  }
+}
